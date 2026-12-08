@@ -12,7 +12,9 @@ from typing import Sequence
 from .scorer import FACTOR_NAMES
 
 
-def render_card(score: dict, evidence: dict[str, list[str]], thesis_statement: str) -> str:
+def render_card(
+    score: dict, evidence: dict[str, list[str]], thesis_statement: str, *, final_verdict: str | None = None
+) -> str:
     repo_slug = score["repo_slug"]
     iso_week = score["iso_week"]
     factor_scores = score["factor_scores"]
@@ -25,13 +27,19 @@ def render_card(score: dict, evidence: dict[str, list[str]], thesis_statement: s
     lines.append(f"iso_week: {iso_week}")
     lines.append(f"total: {total}")
     lines.append(f"verdict: {verdict}")
+    if final_verdict is not None:
+        lines.append(f"forced_verdict: {final_verdict}")
     lines.append("---")
     lines.append("")
     lines.append(f"# {repo_slug} — {iso_week}")
     lines.append("")
     lines.append(f"**Thesis.** {thesis_statement.strip()}")
     lines.append("")
-    lines.append(f"**Score.** {total} / 20 -> `{verdict}`")
+    if final_verdict is None:
+        lines.append(f"**Score.** {total} / 20 -> `{verdict}`")
+    else:
+        lines.append(f"**Weekly allocation.** `{final_verdict}` · {total}/20. Score band: `{verdict}`.")
+        lines.append("See the [portfolio ranking](_rollup.md) for the two attention slots and three retirement candidates.")
     lines.append("")
     lines.append("## Factor sub-scores")
     lines.append("")

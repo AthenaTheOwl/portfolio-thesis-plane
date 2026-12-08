@@ -68,15 +68,16 @@ for bucket, verdict in (("attend", "ATTEND"), ("freeze", "FREEZE"), ("retire", "
 
 ranked = sorted(scored, key=lambda s: (-s["total"], s["repo_slug"]))
 n_repos = len(scored)
-n_dormant = sum(1 for s in scored if s["total"] == 0)
+n_zero = sum(1 for s in scored if s["total"] == 0)
 top = ranked[0]
+leaders = ", ".join(name_by_slug[s["repo_slug"]] for s in ranked if s["total"] == top["total"])
 
 st.subheader(f"week {week}")
 
 c1, c2, c3 = st.columns(3)
 c1.metric("repos scored", n_repos)
-c2.metric("top score", f"{top['total']}/20", help=name_by_slug[top["repo_slug"]])
-c3.metric("dormant (score 0)", n_dormant, help="zero run-evidence and zero on every factor")
+c2.metric("top score", f"{top['total']}/20", help=leaders)
+c3.metric("zero recorded points", n_zero, help="Missing public observations also score zero.")
 
 verdict_filter = st.multiselect(
     "show verdicts",
@@ -111,9 +112,9 @@ st.dataframe(rows, use_container_width=True, hide_index=True)
 attend_names = [name_by_slug[i["repo_slug"]] for i in rollup["attend"]]
 retire_names = [name_by_slug[i["repo_slug"]] for i in rollup["retire"]]
 st.info(
-    f"**headline:** {name_by_slug[top['repo_slug']]} leads at {top['total']}/20. "
-    f"ATTEND is forced onto {', '.join(attend_names)}; {n_dormant} of {n_repos} repos "
-    f"score 0, so the bottom-3 RETIRE bucket is {', '.join(retire_names)}. "
+    f"**headline:** top score {top['total']}/20 ({leaders}). "
+    f"ATTEND is forced onto {', '.join(attend_names)}; {n_zero} of {n_repos} repos "
+    f"have zero recorded points. The bottom-3 RETIRE bucket is {', '.join(retire_names)}. "
     f"the mechanic spends attention every week even when no repo clears the ATTEND band."
 )
 
@@ -164,7 +165,7 @@ try:
     m1, m2, m3 = st.columns(3)
     m1.metric("your total", f"{your_total}/20")
     m2.metric("candidate band", your_verdict_candidate, help="before the forced rollup")
-    m3.metric("vs. top repo", f"{your_total - top['total']:+d}", help=f"top is {name_by_slug[top['repo_slug']]} at {top['total']}/20")
+    m3.metric("vs. top repo", f"{your_total - top['total']:+d}", help=f"top score {top['total']}/20 ({leaders})")
 
     # Re-run the real rollup with the user's repo injected into the portfolio.
     injected_totals = [(slug, t) for slug, t in totals] + [("__yours__", your_total)]

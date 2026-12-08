@@ -1,0 +1,361 @@
+# December 8 interim review. See docs/2026-W50-evidence.md for the cutoff and coverage.
+portfolio-thesis-plane:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/portfolio-thesis-plane/commit/8170a707540b792255c959bae4310a193b0be4d6)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-06-22, 169 days before review. [decisions/DEC-PTP-001-rubric-closure.md](https://github.com/AthenaTheOwl/portfolio-thesis-plane/blob/1a3e69d1c35c72097d7afc8706a5c819f9fa55ca/decisions/DEC-PTP-001-rubric-closure.md)
+binding-constraint:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 3
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - The fixed-task pilot found different readings under equal developer time and equal compute spend. Ask which budget binds before choosing a winner. [METR, November 30](https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/)
+    recent-run-evidence:
+    - '[2026-12-08 · Show the nearest weight change that switches the leading constraint](https://github.com/AthenaTheOwl/binding-constraint/commit/f17fa4c89b307f42afa31fa342662014b1ed190d)'
+    decision-freshness:
+    - No DEC entry found under decisions/ at the [reviewed revision](https://github.com/AthenaTheOwl/binding-constraint/tree/f17fa4c89b307f42afa31fa342662014b1ed190d).
+athena-site:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · Publish two December essays, refresh the catalog and repair portfolio checks](https://github.com/AthenaTheOwl/athena-site/commit/20dac0ac734fa9839f66eccbe5f882b01dbc45f6)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-05-31, 191 days before review. [decisions/DEC-CDCP-023-sensitive-disclosure-discipline.md](https://github.com/AthenaTheOwl/athena-site/blob/e39aae3eee98b920a407c4125f21c80e166b6565/decisions/DEC-CDCP-023-sensitive-disclosure-discipline.md)
+supplier-risk-rag-agent:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 3
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-02 · ops: scheduled replay of run-643dff8f3b9c](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/commit/ba313cea3893d2f7ce75364c45bf97afc38577e9) [2026-11-15 · ops: scheduled replay of run-643dff8f3b9c](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/commit/78c82a4482cd0dda07aa8993cfc0e19c0ed602b0)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-20, 49 days before review. [decisions/DEC-CIT-005-amendment-fenced-json-and-cli-dotenv.md](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/0d085639e8817efc69449a0bee549ce2af6ba80a/decisions/DEC-CIT-005-amendment-fenced-json-and-cli-dotenv.md)
+mcp-security-lab:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 0
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - No landed change in the public lookback at [reviewed revision](https://github.com/AthenaTheOwl/mcp-security-lab/tree/33825dd140dfd191c39a54ddfd27be53a569e3f6).
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-12, 57 days before review. [decisions/DEC-MCPSEC-011-egress-allowlist-lint.md](https://github.com/AthenaTheOwl/mcp-security-lab/blob/da2d9e5106fbcd0eaad503d907f2474ecc841930/decisions/DEC-MCPSEC-011-egress-allowlist-lint.md)
+trace-to-eval-harness:
+  scores:
+    model-release-impact: 1
+    oss-competition: 2
+    paper-drift: 3
+    recent-run-evidence: 4
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - A new software-engineering model can produce fresh traces. The release supplies no failing trace for this registry. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    oss-competition:
+    - The ADK release records failed runs in evaluation reports. Its failure accounting overlaps one step between a raw trace and a checked-in case. [Google ADK 2.14.0, November 7](https://github.com/google/adk-python/releases/tag/v2.14.0)
+    paper-drift:
+    - Harness-dependent results support storing runner configuration beside a frozen replay case. The experiment did not test this converter. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
+    recent-run-evidence:
+    - '[2026-12-08 · Use a reproducible public Field Brief ledger in the bridge example](https://github.com/AthenaTheOwl/trace-to-eval-harness/commit/392260fa957a56726a39202fc891b743609d9d03) [2026-12-08 · Package validation schemas and make the installed trace quickstart runnable](https://github.com/AthenaTheOwl/trace-to-eval-harness/commit/d49ffb47c14490bea4c2f67867c22a1b1a642d98)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-12, 57 days before review. [decisions/DEC-TTE-014-false-success-audit-classifies-tool-errors.md](https://github.com/AthenaTheOwl/trace-to-eval-harness/blob/3c56558f4f9660c4b198026dfdf53901ccf4e988/decisions/DEC-TTE-014-false-success-audit-classifies-tool-errors.md)
+eval-forge:
+  scores:
+    model-release-impact: 2
+    oss-competition: 2
+    paper-drift: 3
+    recent-run-evidence: 2
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - A new API model offers a candidate for the regression suite. A vendor index cannot supply the baseline for these cases. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    oss-competition:
+    - Strands can budget a candidate relative to a control. Its evaluation harness overlaps baseline scoring while the five PR gates have a different scope. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
+    paper-drift:
+    - The authors vary agent harnesses on the same tasks and measure different outcomes. Pin the runner as part of the PR baseline. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
+    recent-run-evidence:
+    - '[2026-12-08 · Ship both evaluation templates and schema with the installed CLI](https://github.com/AthenaTheOwl/eval-forge/commit/e0f7c8bcd85292aca25b92c55f7985db4c316d74)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-19, 50 days before review. [decisions/DEC-EF-004-baseline-coverage.md](https://github.com/AthenaTheOwl/eval-forge/blob/8b72ca545271dff60ad797d5f2b81b28fb424872/decisions/DEC-EF-004-baseline-coverage.md)
+review-queue:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 1
+    recent-run-evidence: 2
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - The AppWorld memory study makes the review of proposed memory edits relevant, but did not measure a human approval queue. [IBM authors, November 19](https://arxiv.org/abs/2611.26361)
+    recent-run-evidence:
+    - '[2026-12-08 · Inspect reviewed diffs by ID and preserve decisions across submissions and retries](https://github.com/AthenaTheOwl/review-queue/commit/744a88873357fc3e4c6abeef0be54d7cc255b649)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-20, 49 days before review. [decisions/DEC-RQ-002-legacy-edit-verdicts-fail-closed.md](https://github.com/AthenaTheOwl/review-queue/blob/d276bc5573890dfefafc3aa7a2e28a0ef763f3bb/decisions/DEC-RQ-002-legacy-edit-verdicts-fail-closed.md)
+agent-notary-layer:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · Clarify what a signed receipt proves and restore the test setup](https://github.com/AthenaTheOwl/agent-notary-layer/commit/9492c46168aeb280e8c126d041592012e4dc628f)'
+    decision-freshness:
+    - No DEC entry found under decisions/ at the [reviewed revision](https://github.com/AthenaTheOwl/agent-notary-layer/tree/9492c46168aeb280e8c126d041592012e4dc628f).
+pattern-index:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · Close the two Field Brief gate reviews with observed 95-day outcomes](https://github.com/AthenaTheOwl/pattern-index/commit/dd9815511d01dd3b0384dee5d60365c12cd46b31)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-06-21, 170 days before review. [decisions/DEC-PIX-001-taxonomy-curation-policy.md](https://github.com/AthenaTheOwl/pattern-index/blob/ffd8af93e215062969ffcd47554cd2e8b7ad39f9/decisions/DEC-PIX-001-taxonomy-curation-policy.md)
+dream-replay-cli:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 3
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - IBM’s AppWorld experiments found the value of retained memory depended on the model. Re-test a proposed memory edit with the intended model before approval. [IBM authors, November 19](https://arxiv.org/abs/2611.26361)
+    recent-run-evidence:
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/dream-replay-cli/commit/d1216c71c2dfd2f3cdad459b128b62e3a32f16d3)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-06-22, 169 days before review. [decisions/DEC-001-promotion-gate-rules.md](https://github.com/AthenaTheOwl/dream-replay-cli/blob/05fe24df82c3f9e01be21f1717294013d463d723/decisions/DEC-001-promotion-gate-rules.md)
+hbm-supply-tracker:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 0
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+    decision-freshness:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+interconnect-queue-risk:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 0
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+    decision-freshness:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+sports-prediction-os:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · Analyze a supplied match artifact and identify the illustrative sample](https://github.com/AthenaTheOwl/sports-prediction-os/commit/b5319013219ce0333cd97aec9aa694514a38443d)'
+    decision-freshness:
+    - No DEC entry found under decisions/ at the [reviewed revision](https://github.com/AthenaTheOwl/sports-prediction-os/tree/b5319013219ce0333cd97aec9aa694514a38443d).
+oulipo-memory-deck:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · Render printable workshop prompts with space for participants to write](https://github.com/AthenaTheOwl/oulipo-memory-deck/commit/e7e269001e99c4e775dc4276b7f968cf1656980d)'
+    decision-freshness:
+    - No DEC entry found under decisions/ at the [reviewed revision](https://github.com/AthenaTheOwl/oulipo-memory-deck/tree/e7e269001e99c4e775dc4276b7f968cf1656980d).
+pre-mortem-ledger:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/pre-mortem-ledger/commit/fe4fcb1296c91ed95dcbc951be5aaf719fa4afe3)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-06-22, 169 days before review. [decisions/DEC-0001-v0.1-cut.md](https://github.com/AthenaTheOwl/pre-mortem-ledger/blob/2b6a789156c84c4309a8003d63910c6d735a5a06/decisions/DEC-0001-v0.1-cut.md)
+source-decay-ledger:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/source-decay-ledger/commit/ac08e3ceafb66210432805a2d52bff8f653cce8e)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-18, 51 days before review. [decisions/DEC-SDL-002-as-of-observations.md](https://github.com/AthenaTheOwl/source-decay-ledger/blob/fecb22e3abe948b33317de062f8232e53c5b64bd/decisions/DEC-SDL-002-as-of-observations.md)
+brief-calibration:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 1
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - The pilot reports a wide uncertainty interval on a small experiment. It illustrates uncertainty and supplies no resolved forecast for Brier scoring. [METR, November 30](https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/)
+    recent-run-evidence:
+    - '[2026-12-08 · Include the calibration demo and support the installed quickstart](https://github.com/AthenaTheOwl/brief-calibration/commit/30df00ccc5eb983f4cfd634b4de92cc6193c8e07)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-06-21, 170 days before review. [decisions/DEC-CAL-001-rubric-v0.md](https://github.com/AthenaTheOwl/brief-calibration/blob/6c118425df97c1fb939cf23922912908adc60afc/decisions/DEC-CAL-001-rubric-v0.md)
+modelswap-replay:
+  scores:
+    model-release-impact: 3
+    oss-competition: 2
+    paper-drift: 3
+    recent-run-evidence: 2
+    decision-freshness: 2
+  evidence:
+    model-release-impact:
+    - Neon gives a router another model with an explicit latency and reasoning tradeoff. Price the same recorded requests before changing the route. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    oss-competition:
+    - Strands exposes relative budgets for a candidate run. Scope overlaps the comparison step; the saved swap and revert decision remains separate. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
+    paper-drift:
+    - Across tested harnesses, pass rates change with the wrapper and allowed turns. Hold harness and resource budget fixed before attributing a win to a model swap. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
+    recent-run-evidence:
+    - '[2026-12-08 · Count distinct requests and expose paid candidates against a free baseline](https://github.com/AthenaTheOwl/modelswap-replay/commit/bd9a5e6e8dd7eaf1f0041032e3ac8b0eca2261b9)'
+    decision-freshness:
+    - Latest addition to the public DEC series landed 2026-10-20, 49 days before review. [decisions/DEC-MSR-001-minimum-sample-guard.md](https://github.com/AthenaTheOwl/modelswap-replay/blob/1b9f9e9d08d698964fad4d0597db086e43947bde/decisions/DEC-MSR-001-minimum-sample-guard.md)
+release-pillar-mapper:
+  scores:
+    model-release-impact: 3
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - Google shipped a model with an explicit latency tradeoff through the API. Map the release to cost-sensitive evaluation bets and separate vendor claims from measured changes. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No scored research result in the reviewed sources for this thesis.
+    recent-run-evidence:
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/release-pillar-mapper/commit/1c3972a747912cb4f84e9dc411cfdb4a1c6bc132)'
+    decision-freshness:
+    - No DEC entry found under decisions/ at the [reviewed revision](https://github.com/AthenaTheOwl/release-pillar-mapper/tree/1c3972a747912cb4f84e9dc411cfdb4a1c6bc132).

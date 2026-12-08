@@ -1,8 +1,6 @@
 # portfolio-thesis-plane
 
-Twenty repos enter the W26 scorecard. Dream Replay CLI and Eval Forge lead at 8/20;
-HBM Supply Tracker and Interconnect Queue Risk are the only zeros. The tool still
-forces a bottom-three RETIRE bucket, so low evidence cannot hide behind a quiet week.
+Modelswap Replay and Trace-to-Eval Harness share the W50 lead at 12/20. Compare the same recorded tasks under a fixed resource budget and runner configuration before attributing a difference to a new model. The [December 8 review](docs/2026-W50-evidence.md) records the cutoff, source coverage and two registry entries with unknown activity.
 
 ## What it does
 
@@ -12,45 +10,12 @@ The thesis-alive score is not a model's mood. It is a five-factor checklist, 0 t
 
 ## Try it
 
-One command, no args, no network. It reads the committed registry and the latest signals, scores every repo, and prints the ranked table:
-
-```
+```bash
 python -m portfolio_thesis_plane show
+python -m portfolio_thesis_plane show --week 2026-W26
 ```
 
-```
-portfolio thesis plane - 2026-W26
-20 repos scored against a 5-factor thesis-alive rubric (0..20).
-
-   #  repo                     score  verdict
-  -------------------------------------------
-   1  Dream Replay CLI           8/20  ATTEND
-   2  Eval Forge                 8/20  ATTEND
-   3  Pattern Index              8/20  FREEZE
-   4  Portfolio Thesis Plane     8/20  FREEZE
-   5  Pre-Mortem Ledger          8/20  FREEZE
-   6  Review Queue               8/20  FREEZE
-   7  Athena Site                7/20  FREEZE
-   8  Brief Calibration          7/20  FREEZE
-   9  Source Decay Ledger        7/20  FREEZE
-  10  MCP Security Lab           6/20  FREEZE
-  11  Supplier Risk RAG Agent    6/20  FREEZE
-  12  Trace-to-Eval Harness      6/20  FREEZE
-  13  Modelswap Replay           4/20  FREEZE
-  14  Oulipo Memory Deck         4/20  FREEZE
-  15  Release Pillar Mapper      4/20  FREEZE
-  16  Agent Notary Layer         3/20  FREEZE
-  17  Binding Constraint         3/20  FREEZE
-  18  Sports Prediction OS       3/20  RETIRE
-  19  HBM Supply Tracker         0/20  RETIRE
-  20  Interconnect Queue Risk    0/20  RETIRE
-
-headline: dream-replay-cli leads at 8/20; ATTEND forced onto Dream Replay CLI, Eval Forge. 2 of 20 repos score 0 (dormant), so the bottom-3 RETIRE bucket is Interconnect Queue Risk, HBM Supply Tracker, Sports Prediction OS.
-```
-
-The two zeros are honest. HBM Supply Tracker and Interconnect Queue Risk have
-registered theses but no W26 signals, so the rubric leaves them at zero. The result is
-a curation queue. Underlying project value sits outside this weekly evidence score.
+The first command opens the latest scorecard. The second reproduces the June ranking, when Dream Replay CLI and Eval Forge led at 8/20. The [W50 roll-up](reports/2026-W50/_rollup.md) lists all 20 December decisions. Two slots always receive ATTEND and three receive RETIRE. See the evidence card before acting on a bottom-three slot.
 
 ## Live demo
 
@@ -71,13 +36,7 @@ Deploy on Streamlit Community Cloud -> New app -> repo
 
 ## How it connects
 
-The registry is the portfolio, so every other repo is an input. W26 puts two evidence
-workflows at the top:
-
-- [dream-replay-cli](https://github.com/AthenaTheOwl/dream-replay-cli) turns a
-  retrospective into a replayable artifact rather than a loose note.
-- [eval-forge](https://github.com/AthenaTheOwl/eval-forge) packages evaluation cases
-  and verdicts into a repeatable gate.
+The two December picks cover different steps. [Modelswap Replay](https://github.com/AthenaTheOwl/modelswap-replay) compares candidate models on the same requests. [Trace-to-Eval Harness](https://github.com/AthenaTheOwl/trace-to-eval-harness) turns a failing run into a case the next revision can replay.
 
 ## How to run
 
@@ -86,10 +45,10 @@ workflows at the top:
 python -m portfolio_thesis_plane show
 
 # regenerate the cards + roll-up for a week
-python -m portfolio_thesis_plane generate --week 2026-W26
+python -m portfolio_thesis_plane generate --week 2026-W50
 
 # one repo's score as JSON
-python -m portfolio_thesis_plane score --repo dream-replay-cli --week 2026-W26
+python -m portfolio_thesis_plane score --repo modelswap-replay --week 2026-W50
 
 # validate the committed registry, rubric, and schemas
 python -m portfolio_thesis_plane validate
@@ -101,8 +60,8 @@ python -m portfolio_thesis_plane validate
 portfolio_thesis_plane/   loader, scorer, renderer, report, cli
 registry/repos.yaml       the twenty repos and their thesis statements
 rubric/thesis-alive.yaml  the five-factor scoring rubric
-signals/2026-W26.yaml     typed inputs: model releases, OSS competitors, paper drops
-reports/2026-W26/         the week's cards + _rollup.md
+signals/2026-W50.yaml     typed inputs: model releases, OSS competitors, paper drops
+reports/2026-W50/         the week's cards + _rollup.md
 schemas/  specs/  decisions/  docs/  tests/
 ```
 

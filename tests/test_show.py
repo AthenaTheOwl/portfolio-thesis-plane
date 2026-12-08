@@ -42,3 +42,12 @@ def test_show_unknown_week_exits_nonzero(capsys) -> None:
     rc = cli.main(["show", "--week", "1999-W01"])
     assert rc == 1
     assert "show:" in capsys.readouterr().err
+
+
+def test_w50_names_both_leaders_and_matches_their_cards(capsys) -> None:
+    assert cli.main(["show", "--week", "2026-W50"]) == 0
+    assert "12/20 (Modelswap Replay, Trace-to-Eval Harness)" in capsys.readouterr().out
+    for slug in ("modelswap-replay", "trace-to-eval-harness"):
+        card = (loader.REPO_ROOT / "reports" / "2026-W50" / f"{slug}.md").read_text(encoding="utf-8")
+        assert "forced_verdict: ATTEND" in card
+        assert "Score band: `FREEZE`" in card

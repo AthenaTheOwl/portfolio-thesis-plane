@@ -1,0 +1,41 @@
+---
+repo_slug: pre-mortem-ledger
+iso_week: 2026-W50
+total: 1
+verdict: RETIRE
+forced_verdict: RETIRE
+---
+
+# pre-mortem-ledger — 2026-W50
+
+**Thesis.** A forced monthly pre-mortem on the largest position — named failure modes with observability triggers, re-scored against what actually happened — catches a thesis going wrong before the post-mortem does.
+
+**Weekly allocation.** `RETIRE` · 1/20. Score band: `RETIRE`.
+See the [portfolio ranking](_rollup.md) for the two attention slots and three retirement candidates.
+
+## Factor sub-scores
+
+| Factor | Score |
+|---|---|
+| model-release-impact | 0 |
+| oss-competition | 0 |
+| paper-drift | 0 |
+| recent-run-evidence | 1 |
+| decision-freshness | 0 |
+
+## Evidence trail
+
+### model-release-impact
+- No scored model release in the reviewed sources for this thesis.
+
+### oss-competition
+- No scored competing open-source release in the reviewed sources for this thesis.
+
+### paper-drift
+- No scored research result in the reviewed sources for this thesis.
+
+### recent-run-evidence
+- [2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/pre-mortem-ledger/commit/fe4fcb1296c91ed95dcbc951be5aaf719fa4afe3)
+
+### decision-freshness
+- Latest addition to the public DEC series landed 2026-06-22, 169 days before review. [decisions/DEC-0001-v0.1-cut.md](https://github.com/AthenaTheOwl/pre-mortem-ledger/blob/2b6a789156c84c4309a8003d63910c6d735a5a06/decisions/DEC-0001-v0.1-cut.md)

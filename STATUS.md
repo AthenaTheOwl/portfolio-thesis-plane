@@ -7,6 +7,8 @@ repo; keep it small and concrete.
 
 ## Current state
 
+The December 8 [W50 evidence review](docs/2026-W50-evidence.md) covers 20 registered theses and 18 verifiable public revisions. [Roll-up and cards](reports/2026-W50/_rollup.md).
+
 - v0.1 ships the data contracts, the registry, the rubric, the
   founding governance decision, three validate-* gate scripts, and
   the first end-to-end calibration row at `reports/2026-W25/`

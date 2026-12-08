@@ -115,23 +115,28 @@ def _cmd_generate(args: argparse.Namespace) -> int:
 
     repo_totals: list[tuple[str, int]] = []
     scores: list[dict] = []
+    evidence_by_slug = {}
     for entry in registry:
         slug = entry["slug"]
         sub_scores, evidence = _extract_scores_and_evidence(signals.get(slug))
         result = score_repo(slug, args.week, sub_scores)
-        card_md = render_card(result, evidence, entry["thesis_statement"])
-        (out_dir / f"{slug}.md").write_text(card_md, encoding="utf-8")
+        evidence_by_slug[slug] = evidence
         repo_totals.append((slug, result["total"]))
         scores.append(result)
 
     rollup = build_rollup(args.week, repo_totals)
     rollup_md = render_rollup(rollup, registry)
+    if (loader.REPO_ROOT / "docs" / f"{args.week}-evidence.md").is_file():
+        rollup_md += f"\n[Review cutoff and evidence coverage](../../docs/{args.week}-evidence.md)\n"
     (out_dir / "_rollup.md").write_text(rollup_md, encoding="utf-8")
 
-    final_by_slug: dict[str, str] = {}
-    for bucket, verdict in (("attend", "ATTEND"), ("freeze", "FREEZE"), ("retire", "RETIRE")):
-        for item in rollup[bucket]:
-            final_by_slug[item["repo_slug"]] = verdict
+    final_by_slug = _verdict_by_slug(rollup)
+    for entry, result in zip(registry, scores):
+        slug = entry["slug"]
+        card = render_card(
+            result, evidence_by_slug[slug], entry["thesis_statement"], final_verdict=final_by_slug[slug]
+        )
+        (out_dir / f"{slug}.md").write_text(card, encoding="utf-8")
     rows = [ledger.build_row(s, final_by_slug[s["repo_slug"]]) for s in scores]
     ledger_file = ledger.append_run(args.week, rows)
 
@@ -200,15 +205,15 @@ def _cmd_show(args: argparse.Namespace) -> int:
     print()
 
     top = ranked[0]
-    bottom = ranked[-1]
+    leaders = ", ".join(name_by_slug[s["repo_slug"]] for s in ranked if s["total"] == top["total"])
     attend = [name_by_slug[i["repo_slug"]] for i in rollup["attend"]]
     retire = [name_by_slug[i["repo_slug"]] for i in rollup["retire"]]
     n_zero = sum(1 for s in scored if s["total"] == 0)
 
     print(
-        f"headline: {top['repo_slug']} leads at {top['total']}/20; "
+        f"headline: top score {top['total']}/20 ({leaders}). "
         f"ATTEND forced onto {', '.join(attend)}. "
-        f"{n_zero} of {len(scored)} repos score 0 (dormant), so the "
+        f"{n_zero} of {len(scored)} repos have zero recorded points. The "
         f"bottom-3 RETIRE bucket is {', '.join(retire)}."
     )
     return 0
