@@ -1,6 +1,6 @@
 # December 8 attention review
 
-Modelswap Replay and Trace-to-Eval Harness tied at 12/20. Give the next replay two controls: the resource budget for each candidate and the exact runner configuration. The Strands release supplies a relative-budget comparator. HarnessTax measures how much a different wrapper can change results on the same benchmark. A cost or pass-rate difference without those controls leaves the model decision open. [Strands CLI release](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1) · [HarnessTax authors](https://arxiv.org/abs/2612.05657)
+Modelswap Replay and Trace-to-Eval Harness tied at 12/20. Give the next replay two controls: the resource budget for each candidate and the exact runner configuration. The Strands release supplies a relative-budget comparator. HarnessTax finds that for a fixed model the harness has little effect on success rate and a much larger effect on cost. A cost or pass-rate difference without those controls leaves the model decision open. [Strands CLI release](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1) · [HarnessTax authors](https://arxiv.org/abs/2612.05657)
 
 ## What the score covers
 

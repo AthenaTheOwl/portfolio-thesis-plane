@@ -100,7 +100,7 @@ trace-to-eval-harness:
     model-release-impact:
     - A new software-engineering model can produce fresh traces. The release supplies no failing trace for this registry. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
     oss-competition:
-    - The ADK release records failed runs in evaluation reports. Its failure accounting overlaps one step between a raw trace and a checked-in case. [Google ADK 2.14.0, November 7](https://github.com/google/adk-python/releases/tag/v2.14.0)
+    - The ADK 2.14.0 notes add multi-run evaluation that combines pass rates across runs and record token metrics for failed calls. Its failure accounting overlaps one step between a raw trace and a checked-in case. [Google ADK 2.14.0, November 7](https://github.com/google/adk-python/releases/tag/v2.14.0)
     paper-drift:
     - Harness-dependent results support storing runner configuration beside a frozen replay case. The experiment did not test this converter. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
     recent-run-evidence:
@@ -332,11 +332,11 @@ modelswap-replay:
     decision-freshness: 2
   evidence:
     model-release-impact:
-    - Neon gives a router another model with an explicit latency and reasoning tradeoff. Price the same recorded requests before changing the route. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    - Neon gives a router another model whose thinking levels trade intelligence against token spend. Price the same recorded requests before changing the route. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
     oss-competition:
     - Strands exposes relative budgets for a candidate run. Scope overlaps the comparison step; the saved swap and revert decision remains separate. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
     paper-drift:
-    - Across tested harnesses, pass rates change with the wrapper and allowed turns. Hold harness and resource budget fixed before attributing a win to a model swap. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
+    - For a fixed model the harness has little effect on success rate and a much larger effect on cost; only 2 of 42 same-model comparisons show a detectable gap. Hold harness and resource budget fixed before attributing a win to a model swap. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
     recent-run-evidence:
     - '[2026-12-08 · Count distinct requests and expose paid candidates against a free baseline](https://github.com/AthenaTheOwl/modelswap-replay/commit/bd9a5e6e8dd7eaf1f0041032e3ac8b0eca2261b9)'
     decision-freshness:
@@ -350,7 +350,7 @@ release-pillar-mapper:
     decision-freshness: 0
   evidence:
     model-release-impact:
-    - Google shipped a model with an explicit latency tradeoff through the API. Map the release to cost-sensitive evaluation bets and separate vendor claims from measured changes. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+    - Google shipped a model through the API whose thinking levels trade intelligence against token spend. Map the release to cost-sensitive evaluation bets and separate vendor claims from measured changes. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
     oss-competition:
     - No scored competing open-source release in the reviewed sources for this thesis.
     paper-drift:

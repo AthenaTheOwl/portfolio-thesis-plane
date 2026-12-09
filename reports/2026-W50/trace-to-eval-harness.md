@@ -29,7 +29,7 @@ See the [portfolio ranking](_rollup.md) for the two attention slots and three re
 - A new software-engineering model can produce fresh traces. The release supplies no failing trace for this registry. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
 
 ### oss-competition
-- The ADK release records failed runs in evaluation reports. Its failure accounting overlaps one step between a raw trace and a checked-in case. [Google ADK 2.14.0, November 7](https://github.com/google/adk-python/releases/tag/v2.14.0)
+- The ADK 2.14.0 notes add multi-run evaluation that combines pass rates across runs and record token metrics for failed calls. Its failure accounting overlaps one step between a raw trace and a checked-in case. [Google ADK 2.14.0, November 7](https://github.com/google/adk-python/releases/tag/v2.14.0)
 
 ### paper-drift
 - Harness-dependent results support storing runner configuration beside a frozen replay case. The experiment did not test this converter. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
