@@ -26,7 +26,7 @@ See the [portfolio ranking](_rollup.md) for the two attention slots and three re
 ## Evidence trail
 
 ### model-release-impact
-- Google shipped a model with an explicit latency tradeoff through the API. Map the release to cost-sensitive evaluation bets and separate vendor claims from measured changes. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+- Google shipped a model through the API whose thinking levels trade intelligence against token spend. Map the release to cost-sensitive evaluation bets and separate vendor claims from measured changes. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
 
 ### oss-competition
 - No scored competing open-source release in the reviewed sources for this thesis.

@@ -26,13 +26,13 @@ See the [portfolio ranking](_rollup.md) for the two attention slots and three re
 ## Evidence trail
 
 ### model-release-impact
-- Neon gives a router another model with an explicit latency and reasoning tradeoff. Price the same recorded requests before changing the route. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+- Neon gives a router another model whose thinking levels trade intelligence against token spend. Price the same recorded requests before changing the route. [Google, November 18](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
 
 ### oss-competition
 - Strands exposes relative budgets for a candidate run. Scope overlaps the comparison step; the saved swap and revert decision remains separate. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
 
 ### paper-drift
-- Across tested harnesses, pass rates change with the wrapper and allowed turns. Hold harness and resource budget fixed before attributing a win to a model swap. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
+- For a fixed model the harness has little effect on success rate and a much larger effect on cost; only 2 of 42 same-model comparisons show a detectable gap. Hold harness and resource budget fixed before attributing a win to a model swap. [HarnessTax, December 3](https://arxiv.org/abs/2612.05657)
 
 ### recent-run-evidence
 - [2026-12-08 · Count distinct requests and expose paid candidates against a free baseline](https://github.com/AthenaTheOwl/modelswap-replay/commit/bd9a5e6e8dd7eaf1f0041032e3ac8b0eca2261b9)
