@@ -98,7 +98,8 @@ for rank, s in enumerate(ranked, start=1):
             "#": rank,
             "repo": name_by_slug[slug],
             "score /20": s["total"],
-            "verdict": verdict_by_slug[slug],
+            "score band": s["verdict"],
+            "weekly allocation": verdict_by_slug[slug],
             "release": fs["model-release-impact"],
             "oss": fs["oss-competition"],
             "paper": fs["paper-drift"],
@@ -117,6 +118,19 @@ st.info(
     f"have zero recorded points. The bottom-3 RETIRE bucket is {', '.join(retire_names)}. "
     f"the mechanic spends attention every week even when no repo clears the ATTEND band."
 )
+
+with st.expander("Evidence by project"):
+    selected = st.selectbox("Project", [row["repo_slug"] for row in ranked], format_func=name_by_slug.get)
+    result = next(row for row in ranked if row["repo_slug"] == selected)
+    st.write(
+        f"{result['total']}/20 · score band {result['verdict']} · "
+        f"weekly allocation {verdict_by_slug[selected]}"
+    )
+    sources = (signals.get(selected) or {}).get("evidence", {})
+    for factor, points in result["factor_scores"].items():
+        st.markdown(f"**{factor} · {points}/4**")
+        for note in sources.get(factor) or ["No evidence recorded for this factor."]:
+            st.markdown(note)
 
 with st.expander("thesis statements for the ATTEND repos"):
     for item in rollup["attend"]:

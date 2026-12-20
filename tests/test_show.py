@@ -51,3 +51,12 @@ def test_w50_names_both_leaders_and_matches_their_cards(capsys) -> None:
         card = (loader.REPO_ROOT / "reports" / "2026-W50" / f"{slug}.md").read_text(encoding="utf-8")
         assert "forced_verdict: ATTEND" in card
         assert "Score band: `FREEZE`" in card
+
+
+def test_show_one_repo_separates_assignment_and_missing_activity(capsys) -> None:
+    assert cli.main(["show", "--week", "2026-W50", "--repo", "modelswap-replay"]) == 0
+    leader = capsys.readouterr().out
+    assert "score band FREEZE | weekly allocation ATTEND" in leader
+    assert "https://" in leader
+    assert cli.main(["show", "--week", "2026-W50", "--repo", "hbm-supply-tracker"]) == 0
+    assert "Activity and decision age are unknown" in capsys.readouterr().out

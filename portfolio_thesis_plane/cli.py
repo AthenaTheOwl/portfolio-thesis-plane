@@ -172,6 +172,9 @@ def _cmd_show(args: argparse.Namespace) -> int:
         return 1
 
     name_by_slug = {entry["slug"]: entry.get("name", entry["slug"]) for entry in registry}
+    if args.repo and args.repo not in name_by_slug:
+        print(f"show: unknown repo {args.repo!r}", file=sys.stderr)
+        return 1
 
     scored: list[dict] = []
     repo_totals: list[tuple[str, int]] = []
@@ -186,13 +189,23 @@ def _cmd_show(args: argparse.Namespace) -> int:
     verdicts = _verdict_by_slug(rollup)
 
     ranked = sorted(scored, key=lambda s: (-s["total"], s["repo_slug"]))
+    if args.repo:
+        selected = next(result for result in ranked if result["repo_slug"] == args.repo)
+        _, evidence = _extract_scores_and_evidence(signals.get(args.repo))
+        print(f"{name_by_slug[args.repo]} - {week}")
+        print(f"{selected['total']}/20 | score band {selected['verdict']} | weekly allocation {verdicts[args.repo]}")
+        for factor, points in selected["factor_scores"].items():
+            print(f"\n{factor}: {points}/4")
+            for note in evidence[factor] or ["No evidence recorded for this factor."]:
+                print(f"  {note}")
+        return 0
 
     name_w = max([len("repo")] + [len(name_by_slug[s["repo_slug"]]) for s in ranked])
 
     print(f"portfolio thesis plane - {week}")
     print(f"{len(ranked)} repos scored against a 5-factor thesis-alive rubric (0..20).")
     print()
-    header = f"  {'#':>2}  {'repo'.ljust(name_w)}  {'score':>5}  verdict"
+    header = f"  {'#':>2}  {'repo'.ljust(name_w)}  {'score':>5}  score band  weekly allocation"
     print(header)
     print("  " + "-" * (len(header) - 2))
     for rank, s in enumerate(ranked, start=1):
@@ -200,7 +213,7 @@ def _cmd_show(args: argparse.Namespace) -> int:
         name = name_by_slug[slug]
         print(
             f"  {rank:>2}  {name.ljust(name_w)}  "
-            f"{s['total']:>3}/20  {verdicts[slug]}"
+            f"{s['total']:>3}/20  {s['verdict']:<10}  {verdicts[slug]}"
         )
     print()
 
@@ -241,6 +254,7 @@ def build_parser() -> argparse.ArgumentParser:
         default=None,
         help="ISO week to show (default: latest committed signals week).",
     )
+    p_show.add_argument("--repo", help="Show one repo's allocation, score band and evidence for each factor.")
     p_show.set_defaults(func=_cmd_show)
 
     p_list = sub.add_parser("list-repos", help="Print registry slugs.")
