@@ -1,4 +1,4 @@
-# STATUS — portfolio-thesis-plane
+# STATUS: portfolio-thesis-plane
 
 A snapshot of where the repo is, where it is brittle, and what the
 next factory run should pick up. The bullet list under
@@ -17,7 +17,7 @@ The December 8 [W50 evidence review](docs/2026-W50-evidence.md) covers 20 regist
 - Twenty cards plus a roll-up exist on disk for 2026-W25. The
   roll-up names two ATTEND picks (`binding-constraint`,
   `portfolio-thesis-plane`) and three RETIRE picks (whichever three
-  zero-scored repos sort last by slug this week — currently
+  zero-scored repos sort last by slug this week, currently
   `trace-to-eval-harness`, `supplier-risk-rag-agent`,
   `sports-prediction-os`).
 - The CLI is runnable: `python -m portfolio_thesis_plane generate

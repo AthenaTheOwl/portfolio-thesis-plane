@@ -1,4 +1,4 @@
-# AGENTS.md — portfolio-thesis-plane
+# AGENTS.md: portfolio-thesis-plane
 
 Operating contract for AI agents working in this repo. Conventions
 match the AthenaTheOwl portfolio.
@@ -41,9 +41,9 @@ Local gates before pushing:
 - `pytest`
 - `python scripts/voice_lint.py`
 - `python scripts/validate_schemas.py`
-- `python scripts/validate_registry.py` — every repo in `registry/repos.yaml` has a
+- `python scripts/validate_registry.py`: every repo in `registry/repos.yaml` has a
   thesis statement and a current verdict
-- `python scripts/validate_rubric.py` — every rubric factor has a scoring rule
+- `python scripts/validate_rubric.py`: every rubric factor has a scoring rule
 - `python scripts/validate_decisions.py`
 
 ## Out of scope

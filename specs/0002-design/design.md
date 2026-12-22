@@ -1,4 +1,4 @@
-# Design — 0002 Design
+# Design: 0002 Design
 
 ## Shape
 
@@ -21,7 +21,7 @@ cross-week audit trail. Four deliverables:
 
 The script reuses the same exit-non-zero-on-failure pattern as the
 spec 0001 validators. Banned words live in a `BANNED_FAIL` constant
-inside the script (not in a YAML the script reads — banned-word
+inside the script (not in a YAML the script reads, since banned-word
 configuration should be guarded by code review, not by data review).
 
 Initial `BANNED_FAIL` set:
@@ -71,7 +71,7 @@ One row per (repo, week). JSON object, one row per line.
 `candidate_verdict` is what the score arithmetic alone says.
 `final_verdict` is what the forced top-2 / bottom-3 mechanic
 decided. They differ exactly when the mechanic overrode the
-arithmetic — which is the load-bearing case the ledger is there to
+arithmetic, which is the load-bearing case the ledger is there to
 audit.
 
 ## Weekly cadence
@@ -89,7 +89,7 @@ else (registry, rubric, scorer, renderer) stays put.
 
 ## Followthrough memo
 
-A new file shape — `reports/<iso-week>/_followthrough.md` — that
+A new file shape (`reports/<iso-week>/_followthrough.md`) that
 references last week's ATTEND list and names what happened to each
 repo. The memo is hand-written. There is no schema; the
 voice_lint.py gate is the only check.

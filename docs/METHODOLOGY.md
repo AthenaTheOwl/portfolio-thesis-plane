@@ -1,4 +1,4 @@
-# Methodology — Portfolio Thesis Plane
+# Methodology: Portfolio Thesis Plane
 
 How the weekly scorecard is computed. This document is the reference
 the user reads when a rubric score feels surprising and the
@@ -14,11 +14,11 @@ one that lands on a Friday.
 
 A run produces exactly three artifact families:
 
-1. `reports/<iso-week>/<slug>.md` — one card per repo in
+1. `reports/<iso-week>/<slug>.md`: one card per repo in
    `registry/repos.yaml`.
-2. `reports/<iso-week>/_rollup.md` — exactly one rollup naming the
+2. `reports/<iso-week>/_rollup.md`: exactly one rollup naming the
    forced top-2 ATTEND and forced bottom-3 RETIRE.
-3. `data/ledger/<iso-week>.jsonl` — one machine-readable row per
+3. `data/ledger/<iso-week>.jsonl`: one machine-readable row per
    repo per week. The ledger is append-only; the renderer can be
    rewritten without losing history.
 
@@ -98,7 +98,7 @@ v0 ships one fully-computed calibration week
 (`reports/2026-W25/` + `data/ledger/2026-W25.jsonl`). The signals
 were hand-curated against the rubric and the cards reflect the
 resulting scores. This is the anchor against which the spec 0002
-weekly cadence is measured — the first automated run should produce
+weekly cadence is measured: the first automated run should produce
 a 2026-W26 rollup that the user finds defensible without manual
 override.
 
@@ -118,7 +118,7 @@ revisit and (if anything changes) a new DEC:
 - **After a surprise.** If a score feels surprising in either
   direction (a quiet repo scored high, a hot repo scored low), the
   user reads this file before changing the rubric. Most "surprises"
-  are the rubric working — that is what mechanical scoring is for.
+  are the rubric working. That is what mechanical scoring is for.
 - **When the ledger gets queried for the first time.** The ledger
   format at `data/ledger/<week>.jsonl` is described in
   `SYSTEM_MAP.md`. Any change to the row shape is a DEC.

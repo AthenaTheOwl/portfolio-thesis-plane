@@ -1,4 +1,4 @@
-# Requirements — 0002 Cadence
+# Requirements: 0002 Cadence
 
 The first non-calibration cycle. Spec 0001 anchored the rubric and
 shipped the 2026-W25 calibration row. Spec 0002 makes the weekly

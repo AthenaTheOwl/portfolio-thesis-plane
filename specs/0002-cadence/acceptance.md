@@ -1,4 +1,4 @@
-# Acceptance — 0002 Cadence
+# Acceptance: 0002 Cadence
 
 "spec 0002 done" means the following hold simultaneously.
 

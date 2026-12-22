@@ -1,4 +1,4 @@
-# Requirements — 0002 Design
+# Requirements: 0002 Design
 
 The second spec is the design ledger for the next cycle. Spec 0001
 anchored the rubric and shipped the 2026-W25 calibration row plus the
