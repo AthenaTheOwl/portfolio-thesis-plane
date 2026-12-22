@@ -1,4 +1,4 @@
-# Acceptance — 0002 Design
+# Acceptance: 0002 Design
 
 "spec 0002 done" means the following hold simultaneously.
 

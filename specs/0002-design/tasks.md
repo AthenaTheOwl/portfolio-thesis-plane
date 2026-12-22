@@ -1,6 +1,6 @@
-# Tasks — 0002 Design
+# Tasks: 0002 Design
 
-## PR 1 — Voice gate
+## PR 1: Voice gate
 
 - [ ] Add `scripts/voice_lint.py` with `BANNED_FAIL` constant
 - [ ] Walk `reports/`, `decisions/`, `docs/` and exit non-zero on
@@ -10,14 +10,14 @@
 - [ ] Wire `voice_lint.py` into `specs/0001-foundation/acceptance.md`
       gate list (already named there; remove the "deferred" caveat)
 
-## PR 2 — Decision gate
+## PR 2: Decision gate
 
 - [ ] Add `scripts/validate_decisions.py`
 - [ ] Validate front-matter shape on every `DEC-PTP-*.md`
 - [ ] Validate filename pattern against `id`
 - [ ] Add a test that exercises one malformed DEC and one clean DEC
 
-## PR 3 — Ledger integration
+## PR 3: Ledger integration
 
 - [ ] Extend `portfolio_thesis_plane.ledger.append_run()` to
       record both `candidate_verdict` and `final_verdict`
@@ -26,7 +26,7 @@
 - [ ] Add a test that asserts the JSONL row shape matches the
       ledger contract in `design.md`
 
-## PR 4 — 2026-W26 cadence row
+## PR 4: 2026-W26 cadence row
 
 - [ ] Curate `signals/2026-W26.yaml` against fresh signals
 - [ ] Run `python -m portfolio_thesis_plane generate --week 2026-W26`

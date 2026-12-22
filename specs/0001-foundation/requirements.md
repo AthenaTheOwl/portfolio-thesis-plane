@@ -1,4 +1,4 @@
-# Requirements — 0001 Foundation
+# Requirements: 0001 Foundation
 
 Numbered requirements for the v0 scaffold of portfolio-thesis-plane.
 The R-PTP-* prefix is the brand tag and appears in every downstream

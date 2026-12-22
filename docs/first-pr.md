@@ -1,7 +1,7 @@
 # First PR
 
 The literal first PR after this scaffold. The goal is the registry,
-the rubric, and the schemas — no scoring runtime, no signal ingest,
+the rubric, and the schemas, with no scoring runtime, no signal ingest,
 no hand-computed week yet.
 
 ## Files this PR adds

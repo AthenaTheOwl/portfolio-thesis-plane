@@ -1,6 +1,6 @@
-# Tasks — 0002 Cadence
+# Tasks: 0002 Cadence
 
-## PR 1 — Voice gate
+## PR 1: Voice gate
 
 - [ ] Add `scripts/voice_lint.py` with `BANNED_FAIL` constant
 - [ ] Walk `reports/`, `decisions/`, `docs/` and exit non-zero on
@@ -10,14 +10,14 @@
 - [ ] Wire `voice_lint.py` into `specs/0001-foundation/acceptance.md`
       gate list (already named there; remove the "deferred" caveat)
 
-## PR 2 — Decision gate
+## PR 2: Decision gate
 
 - [ ] Add `scripts/validate_decisions.py`
 - [ ] Validate front-matter shape on every `DEC-PTP-*.md`
 - [ ] Validate filename pattern against `id`
 - [ ] Add a test that exercises one malformed DEC and one clean DEC
 
-## PR 3 — 2026-W26 cadence row
+## PR 3: 2026-W26 cadence row
 
 - [ ] Curate `signals/2026-W26.yaml` against fresh signals
 - [ ] Run `python -m portfolio_thesis_plane generate --week 2026-W26`

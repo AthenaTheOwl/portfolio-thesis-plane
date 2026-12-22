@@ -1,9 +1,9 @@
-# Tasks — 0001 Foundation
+# Tasks: 0001 Foundation
 
 Checkbox tasks ordered for the first two to three PRs after the
 scaffold.
 
-## PR 1 — Registry, rubric, schemas
+## PR 1: Registry, rubric, schemas
 
 - [ ] Write `schemas/repo-entry.schema.json` per R-PTP-002
 - [ ] Write `schemas/score.schema.json`
@@ -18,7 +18,7 @@ scaffold.
 - [ ] Add `scripts/validate_registry.py` skeleton
 - [ ] Add `scripts/validate_rubric.py` skeleton
 
-## PR 2 — Hand-computed calibration week
+## PR 2: Hand-computed calibration week
 
 - [ ] Hand-curate `signals/model-releases.yaml`,
       `signals/oss-competitors.yaml`, `signals/papers.yaml` for
@@ -28,7 +28,7 @@ scaffold.
 - [ ] Hand-compute the roll-up at `reports/2026-W25/_rollup.md`
 - [ ] Add `scripts/voice_lint.py` skeleton
 
-## PR 3 — Scorer and renderer skeletons
+## PR 3: Scorer and renderer skeletons
 
 - [ ] Implement `src/portfolio_thesis_plane/scorer.py` reading
       the rubric and the signals and producing a `Score` per repo

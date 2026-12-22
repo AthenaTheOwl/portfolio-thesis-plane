@@ -6,7 +6,7 @@ status: accepted
 supersedes: null
 ---
 
-# DEC-PTP-001 — Five-factor rubric closure and forced verdict mechanic
+# DEC-PTP-001: Five-factor rubric closure and forced verdict mechanic
 
 ## Context
 
@@ -39,7 +39,7 @@ The total is the sum; max 20. Verdict buckets are fixed:
 
 Bucket boundaries are inclusive on the high side and exclusive on the
 low side of `FREEZE`. There is no `unscored` verdict on a `Score`
-object — `unscored` is a registry state, not a scoring outcome.
+object: `unscored` is a registry state, not a scoring outcome.
 
 Adding, removing, or renaming a factor requires a successor DEC. The
 verdict thresholds are part of this decision; changing them also

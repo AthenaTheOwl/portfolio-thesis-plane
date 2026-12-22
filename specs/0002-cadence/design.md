@@ -1,4 +1,4 @@
-# Design — 0002 Cadence
+# Design: 0002 Cadence
 
 ## Shape
 
@@ -17,7 +17,7 @@ deliverables:
 
 The script reuses the same exit-non-zero-on-failure pattern as the
 spec 0001 validators. Banned words live in a `BANNED_FAIL` constant
-inside the script (not in a YAML the script reads — banned-word
+inside the script (not in a YAML the script reads: banned-word
 configuration should be guarded by code review, not by data review).
 
 Initial `BANNED_FAIL` set:
@@ -57,7 +57,7 @@ else (registry, rubric, scorer, renderer) stays put.
 
 ## Followthrough memo
 
-A new file shape — `reports/<iso-week>/_followthrough.md` — that
+A new file shape, `reports/<iso-week>/_followthrough.md`, that
 references last week's ATTEND list and names what happened to each
 repo. The memo is hand-written. There is no schema; the
 voice_lint.py gate is the only check.

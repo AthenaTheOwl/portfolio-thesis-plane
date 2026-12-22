@@ -1,4 +1,4 @@
-# System Map — Portfolio Thesis Plane
+# System Map: Portfolio Thesis Plane
 
 How the pieces fit together. This is the page to open when something
 is confusing and the question is "wait, what reads what?"
@@ -68,28 +68,28 @@ is confusing and the question is "wait, what reads what?"
 
 ## Gate set (what `python -m pytest` and the validators guard)
 
-- `python -m pytest` — scorer arithmetic, rollup mechanic, validate
+- `python -m pytest`: scorer arithmetic, rollup mechanic, validate
   scripts.
-- `python scripts/validate_schemas.py` — all schemas are valid
+- `python scripts/validate_schemas.py`: all schemas are valid
   JSON Schema draft 2020-12.
-- `python scripts/validate_registry.py` — every registry entry
+- `python scripts/validate_registry.py`: every registry entry
   validates against `schemas/repo-entry.schema.json`; slugs unique.
-- `python scripts/validate_rubric.py` — exactly five factors; each
+- `python scripts/validate_rubric.py`: exactly five factors; each
   factor has rules covering scores 0..4.
 
 Deferred to spec 0002:
 
-- `python scripts/voice_lint.py` — banned-word check across `*.md`.
-- `python scripts/validate_decisions.py` — DEC front-matter shape.
+- `python scripts/voice_lint.py`: banned-word check across `*.md`.
+- `python scripts/validate_decisions.py`: DEC front-matter shape.
 
 ## Files that hold the load-bearing decisions
 
-- `decisions/DEC-PTP-001-rubric-closure.md` — pins the five-factor
+- `decisions/DEC-PTP-001-rubric-closure.md`: pins the five-factor
   closure, the verdict thresholds (>=15 ATTEND, 8..14 FREEZE, <=7
   RETIRE), and the forced top-2 / bottom-3 rollup mechanic. Any of
   these change ships as a successor DEC.
-- `docs/METHODOLOGY.md` — the prose explanation. The reference the
+- `docs/METHODOLOGY.md`: the prose explanation. The reference the
   user opens when a score feels surprising.
-- `STATUS.md` — the current/limits/next snapshot. The
+- `STATUS.md`: the current/limits/next snapshot. The
   `## Next feature queue` section is the input to the next factory
   run for this repo.

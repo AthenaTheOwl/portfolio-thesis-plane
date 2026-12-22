@@ -1,4 +1,4 @@
-# Product Brief — Portfolio Thesis Plane
+# Product Brief: Portfolio Thesis Plane
 
 A monthly-to-quarterly control plane that scores, calibrates, and audits
 the verdict each repo in the AthenaTheOwl portfolio earns this week.
@@ -10,7 +10,7 @@ do I know it is working?"
 Attention is the scarce resource. With ~20 repos in the portfolio, the
 user (Vignesh) cannot keep every bet alive in working memory. The
 default failure mode is that the loudest repo of the week gets all the
-attention and the quiet ones drift — until a quiet one ships a paper
+attention and the quiet ones drift, until a quiet one ships a paper
 that invalidates the bet six months too late.
 
 The user is the only operator. There is no team. The control plane
@@ -21,16 +21,16 @@ the repo the user has been avoiding thinking about.
 
 A weekly run that consumes:
 
-- `registry/repos.yaml` — the twenty bets being tracked
-- `rubric/thesis-alive.yaml` — the five-factor scoring rubric
-- `signals/<iso-week>.yaml` — hand-curated or ingested evidence
+- `registry/repos.yaml`: the twenty bets being tracked
+- `rubric/thesis-alive.yaml`: the five-factor scoring rubric
+- `signals/<iso-week>.yaml`: hand-curated or ingested evidence
 
 …and produces:
 
-- `reports/<iso-week>/<slug>.md` — one typed verdict card per repo
-- `reports/<iso-week>/_rollup.md` — the forced top-2 ATTEND and
+- `reports/<iso-week>/<slug>.md`: one typed verdict card per repo
+- `reports/<iso-week>/_rollup.md`: the forced top-2 ATTEND and
   bottom-3 RETIRE
-- `data/ledger/<iso-week>.jsonl` — one machine-readable row per repo,
+- `data/ledger/<iso-week>.jsonl`: one machine-readable row per repo,
   appended forever, so cross-week regressions are queryable
 
 The verdict is forced: every repo gets `ATTEND`, `FREEZE`, or `RETIRE`.
@@ -48,7 +48,7 @@ checked into git so the user can read it cold six months later.
 - Every ISO week has a `reports/<week>/` directory and a corresponding
   ledger row.
 - The forced top-2 / bottom-3 mechanic is applied every week,
-  including weeks where every repo scored low — the mechanic is the
+  including weeks where every repo scored low. The mechanic is the
   point.
 - Every rubric change ships as a DEC. The rubric is closed at five
   factors until a successor DEC opens it.
@@ -79,6 +79,6 @@ checked into git so the user can read it cold six months later.
 - A runnable CLI: `python -m portfolio_thesis_plane generate --week
   2026-W25` reproduces the cards from `signals/2026-W25.yaml`.
 
-The deferred work — voice lint, decision-front-matter validator,
-signal ingest, cross-week followthrough — is named in
+The deferred work (voice lint, decision-front-matter validator,
+signal ingest, cross-week followthrough) is named in
 `STATUS.md` under **Next feature queue**.
