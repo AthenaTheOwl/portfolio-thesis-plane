@@ -1,0 +1,400 @@
+# Cutoff 2026-12-25 21:52 UTC. See docs/2026-W52-evidence.md for windows and coverage.
+portfolio-thesis-plane:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 3
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-20 · Reconcile W51 evidence with the two attention slots and expose scoring reasons](https://github.com/AthenaTheOwl/portfolio-thesis-plane/commit/fb0cab4dc552e9980ae7de3e8b994bc81de49df2)'
+    - '[2026-12-09 · State the HarnessTax, ADK and Gemini findings as their sources do (#4)](https://github.com/AthenaTheOwl/portfolio-thesis-plane/commit/3924c772733a19417fea86a4972e6b0a5b156c6d)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-06-22, 186 days before the December 25 cutoff. [decisions/DEC-PTP-001-rubric-closure.md](https://github.com/AthenaTheOwl/portfolio-thesis-plane/blob/1a3e69d1c35c72097d7afc8706a5c819f9fa55ca/decisions/DEC-PTP-001-rubric-closure.md)
+binding-constraint:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 3
+    recent-run-evidence: 3
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - Score carried from W51 pending review. Under the study’s nominal 1× search budget Qwen3-235B scored 31.7 in the team
+      against 17.5 in the base agent at $0.37 versus $0.52 per query. Other model tiers differ. Record the model and budget
+      that bind the comparison. [Luyten et al., December 17, Tables 2–4](https://arxiv.org/html/2612.28759v1#S3.T2)
+    recent-run-evidence:
+    - '[2026-12-08 · Separate Arizona fab milestones from the historical labor-risk distribution](https://github.com/AthenaTheOwl/binding-constraint/commit/24acac54f69310880aca54dea3f3d76545723121)'
+    - '[2026-12-08 · Show the nearest weight change that switches the leading constraint](https://github.com/AthenaTheOwl/binding-constraint/commit/f17fa4c89b307f42afa31fa342662014b1ed190d)'
+    decision-freshness:
+    - No DEC Markdown addition was found under decisions/ through the [cutoff revision](https://github.com/AthenaTheOwl/binding-constraint/tree/8193474bdb26af60237a166bb4980066dd5072c2).
+athena-site:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-21 · audit: weekly portfolio health + status + evidence quorum + DEC graphs + coverage + QA index](https://github.com/AthenaTheOwl/athena-site/commit/5a3dfc72720cf957152dc92ded158deb007f2694)'
+    - '[2026-12-20 · Give each active project a working example and filter the six live demos](https://github.com/AthenaTheOwl/athena-site/commit/f8cd85cb5961c7b270425859864d67931746b2b8)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-05-31, 208 days before the December 25 cutoff. [decisions/DEC-CDCP-023-sensitive-disclosure-discipline.md](https://github.com/AthenaTheOwl/athena-site/blob/e39aae3eee98b920a407c4125f21c80e166b6565/decisions/DEC-CDCP-023-sensitive-disclosure-discipline.md)
+supplier-risk-rag-agent:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-25 · Ask whether any customer reached 10% of Micron''s revenue (#17)](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/commit/2eae49635c046e7b4c321c5d13b0c8570df7345c)'
+    - '[2026-12-20 · Compare concentration disclosures in two NVIDIA filings without an API key](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/commit/d0ba6cf10bf3fe6f2e774dcf26ac35f7baf83daf)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-20, 66 days before the December 25 cutoff. [decisions/DEC-CIT-005-amendment-fenced-json-and-cli-dotenv.md](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/0d085639e8817efc69449a0bee549ce2af6ba80a/decisions/DEC-CIT-005-amendment-fenced-json-and-cli-dotenv.md)
+mcp-security-lab:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-22 · Replace dashes with plain punctuation across the docs (#19)](https://github.com/AthenaTheOwl/mcp-security-lab/commit/38f682287351cd9d6b59c59d1d13fc3627f7a318)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-12, 74 days before the December 25 cutoff. [decisions/DEC-MCPSEC-011-egress-allowlist-lint.md](https://github.com/AthenaTheOwl/mcp-security-lab/blob/da2d9e5106fbcd0eaad503d907f2474ecc841930/decisions/DEC-MCPSEC-011-egress-allowlist-lint.md)
+trace-to-eval-harness:
+  scores:
+    model-release-impact: 1
+    oss-competition: 1
+    paper-drift: 3
+    recent-run-evidence: 4
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - Opus 5.6 and Sonnet 5.6 can produce fresh traces. The release supplies no failing trace for this registry. [Claude Platform
+      release notes, December 21](https://platform.claude.com/docs/en/release-notes/overview)
+    oss-competition:
+    - The SDK ships a background-worker completion check on its own runtime. It adds an upstream test fixture for one SDK
+      and leaves cross-runtime trace replay open. [Claude Agent SDK Python 0.2.194, December 15](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194)
+    paper-drift:
+    - Score carried from W51 pending review. C-Bench makes the event that changes the verdict part of the test case. Keep
+      that event and the eventual state with the saved trace. On Gemini 3.1 Pro, giving the judge the gold state raises pair
+      exact from 18.6% to 61.2%. [Zhu et al., December 16, Tables 5 and 7](https://arxiv.org/html/2612.25888v1#S2.T5)
+    recent-run-evidence:
+    - '[2026-12-25 · Check the W52 evidence packet against its published revisions (#27)](https://github.com/AthenaTheOwl/trace-to-eval-harness/commit/c8d7ba8e04d9d31926e3d3974ed37fa6cfae9d7f)'
+    - '[2026-12-20 · Verify the W51 evidence packet against the published ledger and content](https://github.com/AthenaTheOwl/trace-to-eval-harness/commit/a2f38351d7e828e5edbbfb943355050a59074916)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-12, 74 days before the December 25 cutoff. [decisions/DEC-TTE-014-false-success-audit-classifies-tool-errors.md](https://github.com/AthenaTheOwl/trace-to-eval-harness/blob/3c56558f4f9660c4b198026dfdf53901ccf4e988/decisions/DEC-TTE-014-false-success-audit-classifies-tool-errors.md)
+eval-forge:
+  scores:
+    model-release-impact: 2
+    oss-competition: 2
+    paper-drift: 3
+    recent-run-evidence: 3
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - Two new API models offer candidates for the regression suite. A vendor announcement cannot supply the baseline for these
+      cases. [Claude Platform release notes, December 21](https://platform.claude.com/docs/en/release-notes/overview)
+    oss-competition:
+    - Strands can budget a candidate relative to a control. Its evaluation harness overlaps baseline scoring while the five
+      PR gates have a different scope. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
+    paper-drift:
+    - Score carried from W51 pending review. The top single-item accuracy and the top pair-exact score belong to different
+      judges in C-Bench. A paired acceptance case can require both state-dependent verdicts to be correct. [Zhu et al., December
+      16, Tables 5 and 7](https://arxiv.org/html/2612.25888v1#S2.T5)
+    recent-run-evidence:
+    - '[2026-12-20 · Require both sides of a changed refund decision to pass](https://github.com/AthenaTheOwl/eval-forge/commit/eaa48c317318190abfed4e41aaff809d13512285)'
+    - '[2026-12-08 · Gate five published Field Brief source-reference lists](https://github.com/AthenaTheOwl/eval-forge/commit/e37b2aaa441448a43d7035018ca00ffbb91552ea)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-19, 67 days before the December 25 cutoff. [decisions/DEC-EF-004-baseline-coverage.md](https://github.com/AthenaTheOwl/eval-forge/blob/8b72ca545271dff60ad797d5f2b81b28fb424872/decisions/DEC-EF-004-baseline-coverage.md)
+review-queue:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 1
+    recent-run-evidence: 3
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - Score carried from W51 pending review. C-Bench studies state-dependent decisions. Its gold-state ablation motivates
+      showing a reviewer which event activated a rule. It does not measure a human review queue. [Zhu et al., December 16,
+      Tables 5 and 7](https://arxiv.org/html/2612.25888v1#S2.T5)
+    recent-run-evidence:
+    - '[2026-12-20 · Let visitors decide a saved case before revealing the recorded review](https://github.com/AthenaTheOwl/review-queue/commit/7cf10fdb7a629b957fda2422e141c89075dee334)'
+    - '[2026-12-08 · Queue the persistent checkpoint test with portable review evidence](https://github.com/AthenaTheOwl/review-queue/commit/08ddbcbab58940b38ed215843b9e2377adf155f0)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-20, 66 days before the December 25 cutoff. [decisions/DEC-RQ-002-legacy-edit-verdicts-fail-closed.md](https://github.com/AthenaTheOwl/review-queue/blob/d276bc5573890dfefafc3aa7a2e28a0ef763f3bb/decisions/DEC-RQ-002-legacy-edit-verdicts-fail-closed.md)
+agent-notary-layer:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-08 · Clarify what a signed receipt proves and restore the test setup](https://github.com/AthenaTheOwl/agent-notary-layer/commit/9492c46168aeb280e8c126d041592012e4dc628f)'
+    decision-freshness:
+    - No DEC Markdown addition was found under decisions/ through the [cutoff revision](https://github.com/AthenaTheOwl/agent-notary-layer/tree/a00af10df31c812c5bb9f2674631e969b37eafb5).
+pattern-index:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 2
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-08 · Close the two Field Brief gate reviews with observed 95-day outcomes](https://github.com/AthenaTheOwl/pattern-index/commit/dd9815511d01dd3b0384dee5d60365c12cd46b31)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-06-21, 187 days before the December 25 cutoff. [decisions/DEC-PIX-001-taxonomy-curation-policy.md](https://github.com/AthenaTheOwl/pattern-index/blob/ffd8af93e215062969ffcd47554cd2e8b7ad39f9/decisions/DEC-PIX-001-taxonomy-curation-policy.md)
+dream-replay-cli:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 3
+    recent-run-evidence: 3
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - Score carried from W51 pending review. IBM’s AppWorld experiments found the value of retained memory depended on the
+      model. Re-test a proposed memory edit with the intended model before approval. [IBM authors, November 19](https://arxiv.org/abs/2611.26361)
+    - The paper is dated November 19, 36 days before this cutoff and outside the 30-day window. No newer result has been scored
+      in its place.
+    recent-run-evidence:
+    - '[2026-12-20 · Ship the sample and inspect the output of a chosen replay](https://github.com/AthenaTheOwl/dream-replay-cli/commit/5444eecc4a6b1f017b47fe652bc14d526e0a1555)'
+    - '[2026-12-08 · Use actual trace timestamps for UTC weekly candidate reviews](https://github.com/AthenaTheOwl/dream-replay-cli/commit/215d65f099c5d83a486419c34414bd279fea0e2a)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-06-22, 186 days before the December 25 cutoff. [decisions/DEC-001-promotion-gate-rules.md](https://github.com/AthenaTheOwl/dream-replay-cli/blob/05fe24df82c3f9e01be21f1717294013d463d723/decisions/DEC-001-promotion-gate-rules.md)
+hbm-supply-tracker:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 0
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+    decision-freshness:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+interconnect-queue-risk:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 0
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+    decision-freshness:
+    - No public revision verified for this registry entry. Activity and decision age are unknown.
+sports-prediction-os:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-25 · See when Chelsea''s 19 shots came in the 2-0 loss to Aston Villa (#6)](https://github.com/AthenaTheOwl/sports-prediction-os/commit/86b6bdd5b8134bf2c54d89ee5fb62f928cef00f8)'
+    - '[2026-12-20 · Replay shot accuracy and volume across the Sunday afternoon slate](https://github.com/AthenaTheOwl/sports-prediction-os/commit/5c8549316a7ee886e747e187ff7c43256c9d6ce3)'
+    decision-freshness:
+    - No DEC Markdown addition was found under decisions/ through the [cutoff revision](https://github.com/AthenaTheOwl/sports-prediction-os/tree/86b6bdd5b8134bf2c54d89ee5fb62f928cef00f8).
+oulipo-memory-deck:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 3
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-20 · Deal eight printable prompts and let a writer try one before seeing the sample](https://github.com/AthenaTheOwl/oulipo-memory-deck/commit/c5ea25c57b041a8cc83fe82a0bb5d161b7ad18f0)'
+    - '[2026-12-08 · Render printable workshop prompts with space for participants to write](https://github.com/AthenaTheOwl/oulipo-memory-deck/commit/e7e269001e99c4e775dc4276b7f968cf1656980d)'
+    decision-freshness:
+    - No DEC Markdown addition was found under decisions/ through the [cutoff revision](https://github.com/AthenaTheOwl/oulipo-memory-deck/tree/e2bf29944d290dfe656a60c81d54da0ce80aa804).
+pre-mortem-ledger:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 1
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-22 · Replace dashes with plain punctuation across the docs (#4)](https://github.com/AthenaTheOwl/pre-mortem-ledger/commit/4991737dcb1f32f59c579d2ddc6c9866c1c0a126)'
+    - '[2026-12-08 · ci: update workflow actions for the Node 24 runner](https://github.com/AthenaTheOwl/pre-mortem-ledger/commit/fe4fcb1296c91ed95dcbc951be5aaf719fa4afe3)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-06-22, 186 days before the December 25 cutoff. [decisions/DEC-0001-v0.1-cut.md](https://github.com/AthenaTheOwl/pre-mortem-ledger/blob/2b6a789156c84c4309a8003d63910c6d735a5a06/decisions/DEC-0001-v0.1-cut.md)
+source-decay-ledger:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-25 · See who supplied the six lead sources in the December 25 issue (#5)](https://github.com/AthenaTheOwl/source-decay-ledger/commit/c315eda663174ef6ab339bae3546e7ea13758567)'
+    - '[2026-12-20 · Separate eight recent lead citations from subscription yield](https://github.com/AthenaTheOwl/source-decay-ledger/commit/7676071842dc0d57217f60c9838221d811f02c6c)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-18, 68 days before the December 25 cutoff. [decisions/DEC-SDL-002-as-of-observations.md](https://github.com/AthenaTheOwl/source-decay-ledger/blob/fecb22e3abe948b33317de062f8232e53c5b64bd/decisions/DEC-SDL-002-as-of-observations.md)
+brief-calibration:
+  scores:
+    model-release-impact: 0
+    oss-competition: 0
+    paper-drift: 1
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - No scored model release in the reviewed sources for this thesis.
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - Score carried from W51 pending review. The pilot reports a wide uncertainty interval on a small experiment. It illustrates
+      uncertainty and supplies no resolved forecast for Brier scoring. [METR, November 30](https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/)
+    recent-run-evidence:
+    - '[2026-12-25 · Screen the December 25 issue for forecasts that can be scored (#5)](https://github.com/AthenaTheOwl/brief-calibration/commit/069e790f61dd95e4f4aee644b337da2024eab68e)'
+    - '[2026-12-20 · Screen two more issues and keep measured scores separate from forecasts](https://github.com/AthenaTheOwl/brief-calibration/commit/e75947eab42b8adf4c5e8934f0bf547012eabac4)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-06-21, 187 days before the December 25 cutoff. [decisions/DEC-CAL-001-rubric-v0.md](https://github.com/AthenaTheOwl/brief-calibration/blob/6c118425df97c1fb939cf23922912908adc60afc/decisions/DEC-CAL-001-rubric-v0.md)
+modelswap-replay:
+  scores:
+    model-release-impact: 3
+    oss-competition: 2
+    paper-drift: 3
+    recent-run-evidence: 3
+    decision-freshness: 1
+  evidence:
+    model-release-impact:
+    - Sonnet 5.6 runs at medium effort by default where Sonnet 5.5 ran at high. A swap that leaves effort unset changes two
+      things at once, so record the level with each replay. [Sonnet 5.6 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide)
+    oss-competition:
+    - Strands exposes relative budgets for a candidate run. Scope overlaps the comparison step; the saved swap and revert
+      decision remains separate. [Strands CLI 0.6.1, November 30](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1)
+    - Microsoft can meter a comparison loop by tokens, estimated cost and time. Cost is checked between outer passes and child
+      spend needs explicit accounting. It overlaps budget measurement. [Agent Framework Python 1.29.0, December 18](https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0)
+      [Implementation and scope](https://github.com/microsoft/agent-framework/pull/10823)
+    paper-drift:
+    - Score carried from W51 pending review. The hand-designed Sonnet 5 team on BrowseComp-Plus scores 77.3; its starting
+      single agent scores 69.3 and the tuned single agent scores 79.0. Preserve both controls when a model swap also changes
+      delegation. [Luyten et al., December 17, Tables 2–4](https://arxiv.org/html/2612.28759v1#S3.T2)
+    recent-run-evidence:
+    - '[2026-12-20 · Switch the single-agent comparison without changing the team](https://github.com/AthenaTheOwl/modelswap-replay/commit/51704a18d67731d6ebf65f0c75f5d43a168ef7ce)'
+    - '[2026-12-08 · Show how evidence for a harness swap changes with the equivalence margin](https://github.com/AthenaTheOwl/modelswap-replay/commit/4e6306de03bce036140e1618d005c53326ced58e)'
+    decision-freshness:
+    - The last addition to the public DEC series landed 2026-10-20, 66 days before the December 25 cutoff. [decisions/DEC-MSR-001-minimum-sample-guard.md](https://github.com/AthenaTheOwl/modelswap-replay/blob/1b9f9e9d08d698964fad4d0597db086e43947bde/decisions/DEC-MSR-001-minimum-sample-guard.md)
+release-pillar-mapper:
+  scores:
+    model-release-impact: 3
+    oss-competition: 0
+    paper-drift: 0
+    recent-run-evidence: 4
+    decision-freshness: 0
+  evidence:
+    model-release-impact:
+    - The December 21 release changes a default and the replay rules as well as the models. The new map keeps those apart
+      from the unchanged token price. [Claude Platform release notes, December 21](https://platform.claude.com/docs/en/release-notes/overview)
+    oss-competition:
+    - No scored competing open-source release in the reviewed sources for this thesis.
+    paper-drift:
+    - No paper is scored for this thesis. New W52 papers are listed unscored in docs/2026-W52-evidence.md.
+    recent-run-evidence:
+    - '[2026-12-25 · Separate a model change from a default change when testing Claude 5.6 (#5)](https://github.com/AthenaTheOwl/release-pillar-mapper/commit/3a50b7b3cc37a6e7206ecacdf680c7cd0a5c3069)'
+    - '[2026-12-20 · Map background agent completion to the four runtimes that need a check](https://github.com/AthenaTheOwl/release-pillar-mapper/commit/cfbf5ce5d3794aba26ce51635e19098a06f05ba0)'
+    decision-freshness:
+    - No DEC Markdown addition was found under decisions/ through the [cutoff revision](https://github.com/AthenaTheOwl/release-pillar-mapper/tree/3a50b7b3cc37a6e7206ecacdf680c7cd0a5c3069).
